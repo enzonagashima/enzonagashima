@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="195" viewBox="0 0 350 195" role="img" aria-labelledby="t">
+  <title id="t">Linguagens mais usadas</title>
+  <rect x="0.5" y="0.5" width="349" height="194" rx="6" fill="#0d1117" stroke="#30363d"/>
+  <text x="25" y="35" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="18" font-weight="600" fill="#58a6ff">Linguagens mais usadas</text>
+  <clipPath id="barra"><rect x="25" y="52" width="300" height="8" rx="4"/></clipPath>
+  <g clip-path="url(#barra)">
+  <rect x="25.0" y="52" width="252.6" height="8" fill="#3572A5"/>
+  <rect x="277.6" y="52" width="17.5" height="8" fill="#f1e05a"/>
+  <rect x="295.1" y="52" width="12.2" height="8" fill="#3178c6"/>
+  <rect x="307.3" y="52" width="11.1" height="8" fill="#e34c26"/>
+  <rect x="318.4" y="52" width="6.3" height="8" fill="#663399"/>
+  <rect x="324.7" y="52" width="2.0" height="8" fill="#384d54"/>
+  </g>
+  <circle cx="30" cy="84" r="5" fill="#3572A5"/>
+  <text x="41" y="88" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="12" fill="#c9d1d9">Python <tspan fill="#8b949e">84.2%</tspan></text>
+  <circle cx="190" cy="84" r="5" fill="#f1e05a"/>
+  <text x="201" y="88" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="12" fill="#c9d1d9">JavaScript <tspan fill="#8b949e">5.8%</tspan></text>
+  <circle cx="30" cy="109" r="5" fill="#3178c6"/>
+  <text x="41" y="113" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="12" fill="#c9d1d9">TypeScript <tspan fill="#8b949e">4.1%</tspan></text>
+  <circle cx="190" cy="109" r="5" fill="#e34c26"/>
+  <text x="201" y="113" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="12" fill="#c9d1d9">HTML <tspan fill="#8b949e">3.7%</tspan></text>
+  <circle cx="30" cy="134" r="5" fill="#663399"/>
+  <text x="41" y="138" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="12" fill="#c9d1d9">CSS <tspan fill="#8b949e">2.1%</tspan></text>
+  <circle cx="190" cy="134" r="5" fill="#384d54"/>
+  <text x="201" y="138" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="12" fill="#c9d1d9">Dockerfile <tspan fill="#8b949e">0.1%</tspan></text>
+</svg>
