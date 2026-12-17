@@ -8,9 +8,8 @@ Olá! Sou o **Enzo Hideki**, **desenvolvedor full stack** com foco em backend. C
 Meu projeto principal hoje é a [**Loja Testável**](https://github.com/enzonagashima/loja-testavel), uma loja completa com React, Fastify e PostgreSQL: estoque, cupons, frete, parcelamento e pagamento, com 241 testes e 100% de pontuação no teste de mutação. Também dou workshops de programação para adolescentes, resolvendo problemas reais da comunidade.
 
 <p>
-  <!-- Para ativar, troque SEU-USUARIO e SEU-EMAIL e apague os comentários em volta. -->
-  <!-- <a href="https://www.linkedin.com/in/SEU-USUARIO/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> -->
-  <!-- <a href="mailto:SEU-EMAIL"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a> -->
+  <a href="https://www.linkedin.com/in/enzo-hideki-910673233/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:enzohidekih@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
   <a href="https://github.com/enzonagashima?tab=repositories"><img src="https://img.shields.io/github/stars/enzonagashima?style=for-the-badge&logo=github&label=Estrelas&color=238636" alt="Estrelas" /></a>
   <a href="https://github.com/enzonagashima?tab=followers"><img src="https://img.shields.io/github/followers/enzonagashima?style=for-the-badge&logo=github&label=Seguidores&color=0e7c86" alt="Seguidores" /></a>
   <a href="https://github.com/enzonagashima/loja-testavel"><img src="https://img.shields.io/badge/Projeto%20destaque-Loja%20Test%C3%A1vel-8250df?style=for-the-badge&logo=testinglibrary&logoColor=white" alt="Projeto destaque: Loja Testável" /></a>
