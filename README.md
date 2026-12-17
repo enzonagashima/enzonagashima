@@ -1,10 +1,11 @@
 <h1>Enzo Hideki</h1>
 
-<img src="https://img.shields.io/badge/QA%20%26%20Desenvolvedor%20Backend-0d1117?style=for-the-badge&logoColor=white" alt="QA e Desenvolvedor Backend" />
+<!-- Foco atual: desenvolvimento. Para mudar para QA depois, troque o texto do selo e o primeiro parágrafo. -->
+<img src="https://img.shields.io/badge/Desenvolvedor%20Full%20Stack-0d1117?style=for-the-badge&logoColor=white" alt="Desenvolvedor Full Stack" />
 
-Olá! Sou o **Enzo Hideki**, desenvolvedor com foco em **qualidade de software, backend e automação**. Gosto de construir APIs, automatizar o que dá para automatizar e, principalmente, **provar que o código funciona**: do teste unitário ao teste de concorrência contra banco de verdade.
+Olá! Sou o **Enzo Hideki**, **desenvolvedor full stack** com foco em backend. Construo APIs em Node.js e Python, interfaces em React e automações que resolvem problemas reais. Meu diferencial é entregar código **testado de verdade**: do teste unitário ao teste de concorrência contra banco de dados real.
 
-Meu projeto principal hoje é a [**Loja Testável**](https://github.com/enzonagashima/loja-testavel), uma loja completa construída para ser testada em todas as camadas, com 100% de pontuação no teste de mutação. Também dou workshops de programação para adolescentes, resolvendo problemas reais da comunidade.
+Meu projeto principal hoje é a [**Loja Testável**](https://github.com/enzonagashima/loja-testavel), uma loja completa com React, Fastify e PostgreSQL: estoque, cupons, frete, parcelamento e pagamento, com 241 testes e 100% de pontuação no teste de mutação. Também dou workshops de programação para adolescentes, resolvendo problemas reais da comunidade.
 
 <p>
   <!-- Para ativar, troque SEU-USUARIO e SEU-EMAIL e apague os comentários em volta. -->
@@ -42,9 +43,9 @@ Meu projeto principal hoje é a [**Loja Testável**](https://github.com/enzonaga
 
 | Projeto | O que é | Stack |
 | --- | --- | --- |
-| 🧪 [**Loja Testável**](https://github.com/enzonagashima/loja-testavel) | Loja com checkout construída para ser testada: 241 testes, mutação em 100%, concorrência com PostgreSQL real e um *modo bug* que prova que os testes pegam cada defeito. | TypeScript, React, Fastify, PostgreSQL |
+| 🧪 [**Loja Testável**](https://github.com/enzonagashima/loja-testavel) | Loja full stack com vitrine, filtros, carrinho, cupons, frete, parcelamento e pagamento. 241 testes, mutação em 100% e teste de concorrência com PostgreSQL real. | TypeScript, React, Fastify, PostgreSQL |
 | 🔎 [**Testgap**](https://github.com/enzonagashima/Testgap) | Plataforma para montar e auditar datasets que ensinam IA a encontrar lacunas em suítes de teste. | Python, Streamlit, Pydantic, SQLite |
-| 🎭 [**E2E-test-suite**](https://github.com/enzonagashima/E2E-test-suite) | 30 testes de API e UI com Page Objects, regressão visual, CI e Docker. | Playwright, TypeScript |
 | 📬 [**AsyncNotify**](https://github.com/enzonagashima/AsyncNotify) | Notificações assíncronas com fila, retry, dead-letter e webhooks, sem nenhuma dependência. | Node.js |
 | 🛒 [**API.nodejs**](https://github.com/enzonagashima/API.nodejs) | API REST de pedidos com validação, testes e Docker. | Node.js, Express, MongoDB |
+| 🎭 [**E2E-test-suite**](https://github.com/enzonagashima/E2E-test-suite) | 30 testes de API e UI com Page Objects, regressão visual, CI e Docker. | Playwright, TypeScript |
 | 🎚️ [**Mesa de Som Virtual**](https://github.com/enzonagashima/workshoppeniel) | Projeto de workshop para ensinar adolescentes a programar resolvendo um problema real da igreja. | Python, SQLite |
