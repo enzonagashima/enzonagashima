@@ -5,7 +5,6 @@
 
 Olá! Sou o **Enzo Hideki**, **desenvolvedor full stack** com foco em backend. Construo APIs em Node.js e Python, interfaces em React e automações que resolvem problemas reais. Meu diferencial é entregar código **testado de verdade**: do teste unitário ao teste de concorrência contra banco de dados real.
 
-Meu projeto principal hoje é a [**Loja Testável**](https://github.com/enzonagashima/loja-testavel), uma loja completa com React, Fastify e PostgreSQL: estoque, cupons, frete, parcelamento e pagamento, com 241 testes e 100% de pontuação no teste de mutação. Também dou workshops de programação para adolescentes, resolvendo problemas reais da comunidade.
 
 <p>
   <a href="https://www.linkedin.com/in/enzo-hideki-910673233/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
