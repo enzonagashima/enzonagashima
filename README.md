@@ -5,12 +5,15 @@
 
 Olá! Sou o **Enzo Hideki**, **desenvolvedor full stack** com foco em backend. Construo APIs em Node.js e Python, interfaces em React e automações que resolvem problemas reais. Meu diferencial é entregar código **testado de verdade**: do teste unitário ao teste de concorrência contra banco de dados real.
 
+Meu projeto mais recente é o [**Pix Local**](https://github.com/enzonagashima/pix-local): um emulador da API Pix do Banco Central que confere cada resposta contra a especificação oficial (e achou 7 defeitos nela, reportados ao próprio BACEN) e imita as particularidades de bancos reais, como Efí e Inter.
+
 
 <p>
   <a href="https://www.linkedin.com/in/enzo-hideki-910673233/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:enzohidekih@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
   <a href="https://github.com/enzonagashima?tab=repositories"><img src="https://img.shields.io/github/stars/enzonagashima?style=for-the-badge&logo=github&label=Estrelas&color=238636" alt="Estrelas" /></a>
   <a href="https://github.com/enzonagashima?tab=followers"><img src="https://img.shields.io/github/followers/enzonagashima?style=for-the-badge&logo=github&label=Seguidores&color=0e7c86" alt="Seguidores" /></a>
+  <a href="https://github.com/enzonagashima/pix-local"><img src="https://img.shields.io/badge/Novo-Pix%20Local-32bcad?style=for-the-badge&logo=pix&logoColor=white" alt="Novo projeto: Pix Local" /></a>
   <a href="https://github.com/enzonagashima/loja-testavel"><img src="https://img.shields.io/badge/Projeto%20destaque-Loja%20Test%C3%A1vel-8250df?style=for-the-badge&logo=testinglibrary&logoColor=white" alt="Projeto destaque: Loja Testável" /></a>
 </p>
 
@@ -41,6 +44,7 @@ Olá! Sou o **Enzo Hideki**, **desenvolvedor full stack** com foco em backend. C
 
 | Projeto | O que é | Stack |
 | --- | --- | --- |
+| 💠 [**Pix Local**](https://github.com/enzonagashima/pix-local) | Emulador da API Pix do Banco Central: cobranças, QR Code, webhooks e devoluções sem sandbox, com perfis que imitam bancos reais (Efí, Inter). Cada resposta é conferida contra a spec oficial. | TypeScript, Fastify, Docker |
 | 🧪 [**Loja Testável**](https://github.com/enzonagashima/loja-testavel) | Loja full stack com vitrine, filtros, carrinho, cupons, frete, parcelamento e pagamento. 241 testes, mutação em 100% e teste de concorrência com PostgreSQL real. | TypeScript, React, Fastify, PostgreSQL |
 | 🔎 [**Testgap**](https://github.com/enzonagashima/Testgap) | Plataforma para montar e auditar datasets que ensinam IA a encontrar lacunas em suítes de teste. | Python, Streamlit, Pydantic, SQLite |
 | 📬 [**AsyncNotify**](https://github.com/enzonagashima/AsyncNotify) | Notificações assíncronas com fila, retry, dead-letter e webhooks, sem nenhuma dependência. | Node.js |
