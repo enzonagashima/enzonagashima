@@ -5,7 +5,7 @@
 
 Olá! Sou o **Enzo Hideki**, **desenvolvedor full stack** com foco em backend. Construo APIs em Node.js e Python, interfaces em React e automações que resolvem problemas reais. Meu diferencial é entregar código **testado de verdade**: do teste unitário ao teste de concorrência contra banco de dados real.
 
-Meu projeto mais recente é o [**Pix Local**](https://github.com/enzonagashima/pix-local): um emulador da API Pix do Banco Central que confere cada resposta contra a especificação oficial (e achou 7 defeitos nela, reportados ao próprio BACEN) e imita as particularidades de bancos reais, como Efí e Inter.
+Meu projeto mais recente é o [**Pix Local**](https://github.com/enzonagashima/pix-local): um emulador da API Pix do Banco Central que confere cada resposta contra a especificação oficial (e achou 8 defeitos nela, reportados ao próprio BACEN) e imita as particularidades de seis bancos e instituições reais, como Inter, Bradesco e Sicredi.
 
 
 <p>
@@ -44,7 +44,7 @@ Meu projeto mais recente é o [**Pix Local**](https://github.com/enzonagashima/p
 
 | Projeto | O que é | Stack |
 | --- | --- | --- |
-| 💠 [**Pix Local**](https://github.com/enzonagashima/pix-local) | Emulador da API Pix do Banco Central: cobranças, QR Code, webhooks e devoluções sem sandbox, com perfis que imitam bancos reais (Efí, Inter). Cada resposta é conferida contra a spec oficial. | TypeScript, Fastify, Docker |
+| 💠 [**Pix Local**](https://github.com/enzonagashima/pix-local) | Emulador da API Pix do Banco Central: cobranças, QR Code, webhooks e devoluções sem sandbox, com perfis que imitam Efí, Inter, Bradesco, Sicredi e Cielo, além de cobrança com vencimento e caos no webhook. Cada resposta é conferida contra a spec oficial. | TypeScript, Fastify, Docker |
 | 🧪 [**Loja Testável**](https://github.com/enzonagashima/loja-testavel) | Loja full stack com vitrine, filtros, carrinho, cupons, frete, parcelamento e pagamento. 241 testes, mutação em 100% e teste de concorrência com PostgreSQL real. | TypeScript, React, Fastify, PostgreSQL |
 | 🔎 [**Testgap**](https://github.com/enzonagashima/Testgap) | Plataforma para montar e auditar datasets que ensinam IA a encontrar lacunas em suítes de teste. | Python, Streamlit, Pydantic, SQLite |
 | 📬 [**AsyncNotify**](https://github.com/enzonagashima/AsyncNotify) | Notificações assíncronas com fila, retry, dead-letter e webhooks, sem nenhuma dependência. | Node.js |
