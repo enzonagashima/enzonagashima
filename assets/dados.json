@@ -1,17 +1,17 @@
 {
   "name": "Enzo Hideki",
   "stars": 0,
-  "commits": 55,
+  "commits": 78,
   "prs": 9,
   "issues": 1,
   "contributedTo": 1,
-  "followers": 5,
+  "followers": 6,
   "languages": {
     "Python": 419264,
-    "Dockerfile": 1668,
+    "Dockerfile": 2479,
     "JavaScript": 41465,
     "HTML": 29140,
-    "TypeScript": 189108,
+    "TypeScript": 395124,
     "CSS": 29535
   }
 }
